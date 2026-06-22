@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>
+
+        Bidirectional Rich Text Sync
+
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>
+
+        Bidirectional Rich Text Sync Across Iframes
+
+    </h1>
+
+
+    <div class="container">
+
+        <div class="frame-container">
+
+            <h2>Frame A</h2>
+
+            <iframe
+
+                id="frame1"
+
+                src="editor.html">
+
+            </iframe>
+
+        </div>
+
+
+
+        <div class="frame-container">
+
+            <h2>Frame B</h2>
+
+            <iframe
+
+                id="frame2"
+
+                src="editor.html">
+
+            </iframe>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="log-section">
+
+        <h2>
+
+            Action Log
+
+        </h2>
+
+        <div id="log"></div>
+
+    </div>
+
+
+    <script src="host.js"></script>
+
+
+</body>
+
+</html>
